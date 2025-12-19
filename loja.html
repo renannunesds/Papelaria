@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja - Papelaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Loja da Papelaria</h1>
+
+<input type="text" id="clienteNome" placeholder="Nome do cliente">
+<input type="text" id="clienteCpf" placeholder="CPF do cliente">
+
+<select id="produtoSelect"></select>
+<input type="number" id="quantidade" placeholder="Quantidade">
+
+<button onclick="adicionarCarrinho()">Adicionar ao carrinho</button>
+
+<h2>Carrinho</h2>
+<ul id="carrinho"></ul>
+
+<button onclick="finalizarCompra()">Finalizar Compra</button>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+<script src="firebase.js"></script>
+<script src="loja.js"></script>
+</body>
+</html>
